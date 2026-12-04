@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Made in? 🌍
 
 A browser game about where things come from.
@@ -75,6 +74,3 @@ in **Settings → Pages → Custom domain** and follow GitHub's DNS instructions
 ## License
 
 MIT. See [LICENSE](LICENSE).
-=======
-# made-in
->>>>>>> e4fa09a420ce7b5eab95cf6d41782426a49fd5c9
