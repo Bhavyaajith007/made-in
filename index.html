@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Made In? – the where-is-it-from game</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+<h1>Made in?</h1>
+<p class="sub">Guess where things come from, or name everything a country gave the world.</p>
+<div class="tabs" role="tablist">
+<button class="tab" role="tab" id="t1" aria-selected="true">Guess the origin</button>
+<button class="tab" role="tab" id="t2" aria-selected="false">Name the things</button>
+</div>
+
+<section id="m1" class="card">
+<div class="stats"><span>Score <b id="sc">0</b></span><span>Streak <b id="st">0</b></span><span>Best streak <b id="bs">0</b></span></div>
+<div id="q"></div>
+</section>
+
+<section id="m2" class="card hidden">
+<div class="stats"><span>Found <b id="fd">0</b> of <b id="tt">0</b></span></div>
+<span class="kind">Country</span>
+<div class="big" id="cn"></div>
+<form class="guess" id="gf" autocomplete="off">
+<input type="text" id="gi" placeholder="A dog breed, a dish, a game, a person…" aria-label="Your guess">
+<button class="go" style="margin:0" type="submit">Guess</button>
+</form>
+<p class="msg" id="gm" aria-live="polite"></p>
+<div class="chips" id="ch"></div>
+<button class="go" id="nx2" type="button">Next country</button>
+<button class="ghost" id="rv" type="button">Show answers</button>
+<p class="msg">Our lists are short, so a true answer can still be missing.</p>
+</section>
+</main>
+<script src="js/game.js"></script>
+</body>
+</html>

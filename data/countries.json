@@ -1,0 +1,394 @@
+{
+  "India": [
+    {
+      "name": "Chess",
+      "category": "Game",
+      "aliases": [
+        "chaturanga"
+      ]
+    },
+    {
+      "name": "Yoga",
+      "category": "Practice",
+      "aliases": []
+    },
+    {
+      "name": "The number zero",
+      "category": "Idea",
+      "aliases": [
+        "zero",
+        "0"
+      ]
+    },
+    {
+      "name": "Ludo",
+      "category": "Game",
+      "aliases": [
+        "pachisi"
+      ]
+    },
+    {
+      "name": "Snakes and Ladders",
+      "category": "Game",
+      "aliases": [
+        "snakes and ladder",
+        "moksha patam"
+      ]
+    },
+    {
+      "name": "Kabaddi",
+      "category": "Sport",
+      "aliases": []
+    },
+    {
+      "name": "Ayurveda",
+      "category": "Medicine",
+      "aliases": []
+    }
+  ],
+  "Japan": [
+    {
+      "name": "Judo",
+      "category": "Martial art",
+      "aliases": []
+    },
+    {
+      "name": "Sumo",
+      "category": "Sport",
+      "aliases": []
+    },
+    {
+      "name": "Origami",
+      "category": "Art",
+      "aliases": []
+    },
+    {
+      "name": "Karate",
+      "category": "Martial art",
+      "aliases": []
+    },
+    {
+      "name": "Shiba Inu",
+      "category": "Dog",
+      "aliases": [
+        "shiba"
+      ]
+    },
+    {
+      "name": "Akita",
+      "category": "Dog",
+      "aliases": [
+        "akita inu"
+      ]
+    },
+    {
+      "name": "Karaoke",
+      "category": "Invention",
+      "aliases": []
+    },
+    {
+      "name": "Emoji",
+      "category": "Invention",
+      "aliases": [
+        "emojis"
+      ]
+    },
+    {
+      "name": "Shogi",
+      "category": "Game",
+      "aliases": []
+    },
+    {
+      "name": "Ikebana",
+      "category": "Art",
+      "aliases": []
+    }
+  ],
+  "Brazil": [
+    {
+      "name": "Samba",
+      "category": "Dance",
+      "aliases": []
+    },
+    {
+      "name": "Capoeira",
+      "category": "Martial art",
+      "aliases": []
+    },
+    {
+      "name": "Bossa nova",
+      "category": "Music",
+      "aliases": []
+    },
+    {
+      "name": "Caipirinha",
+      "category": "Drink",
+      "aliases": []
+    },
+    {
+      "name": "Feijoada",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Brazilian jiu-jitsu",
+      "category": "Martial art",
+      "aliases": [
+        "bjj",
+        "jiu jitsu",
+        "jiu-jitsu"
+      ]
+    },
+    {
+      "name": "Pelé",
+      "category": "Person",
+      "aliases": [
+        "pele"
+      ]
+    },
+    {
+      "name": "Santos-Dumont",
+      "category": "Person",
+      "aliases": [
+        "alberto santos-dumont",
+        "santos dumont"
+      ]
+    }
+  ],
+  "Mexico": [
+    {
+      "name": "Chihuahua",
+      "category": "Dog",
+      "aliases": []
+    },
+    {
+      "name": "Tacos",
+      "category": "Food",
+      "aliases": [
+        "taco"
+      ]
+    },
+    {
+      "name": "Tequila",
+      "category": "Drink",
+      "aliases": []
+    },
+    {
+      "name": "Mole",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Xoloitzcuintli",
+      "category": "Dog",
+      "aliases": [
+        "xolo",
+        "mexican hairless dog"
+      ]
+    },
+    {
+      "name": "Lucha libre",
+      "category": "Sport",
+      "aliases": []
+    },
+    {
+      "name": "Mariachi",
+      "category": "Music",
+      "aliases": []
+    },
+    {
+      "name": "Axolotl",
+      "category": "Animal",
+      "aliases": []
+    }
+  ],
+  "Germany": [
+    {
+      "name": "Dachshund",
+      "category": "Dog",
+      "aliases": []
+    },
+    {
+      "name": "Great Dane",
+      "category": "Dog",
+      "aliases": []
+    },
+    {
+      "name": "Rottweiler",
+      "category": "Dog",
+      "aliases": []
+    },
+    {
+      "name": "Bratwurst",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Oktoberfest",
+      "category": "Festival",
+      "aliases": []
+    },
+    {
+      "name": "Kindergarten",
+      "category": "Idea",
+      "aliases": []
+    },
+    {
+      "name": "Beethoven",
+      "category": "Person",
+      "aliases": [
+        "ludwig van beethoven"
+      ]
+    },
+    {
+      "name": "Einstein",
+      "category": "Person",
+      "aliases": [
+        "albert einstein"
+      ]
+    },
+    {
+      "name": "Gummy bears",
+      "category": "Food",
+      "aliases": [
+        "gummibears",
+        "gummy bear",
+        "haribo"
+      ]
+    },
+    {
+      "name": "Automobile",
+      "category": "Invention",
+      "aliases": [
+        "car",
+        "the car",
+        "benz"
+      ]
+    }
+  ],
+  "China": [
+    {
+      "name": "Paper",
+      "category": "Invention",
+      "aliases": []
+    },
+    {
+      "name": "Tea",
+      "category": "Drink",
+      "aliases": []
+    },
+    {
+      "name": "Silk",
+      "category": "Material",
+      "aliases": []
+    },
+    {
+      "name": "Gunpowder",
+      "category": "Invention",
+      "aliases": []
+    },
+    {
+      "name": "Compass",
+      "category": "Invention",
+      "aliases": [
+        "magnetic compass"
+      ]
+    },
+    {
+      "name": "Mahjong",
+      "category": "Game",
+      "aliases": [
+        "mah-jong",
+        "mah jong"
+      ]
+    },
+    {
+      "name": "Go",
+      "category": "Game",
+      "aliases": [
+        "weiqi",
+        "baduk"
+      ]
+    },
+    {
+      "name": "Kung fu",
+      "category": "Martial art",
+      "aliases": [
+        "kungfu"
+      ]
+    },
+    {
+      "name": "Pekingese",
+      "category": "Dog",
+      "aliases": [
+        "pekinese"
+      ]
+    },
+    {
+      "name": "Shar-Pei",
+      "category": "Dog",
+      "aliases": [
+        "shar pei",
+        "sharpei"
+      ]
+    },
+    {
+      "name": "Chow Chow",
+      "category": "Dog",
+      "aliases": [
+        "chow"
+      ]
+    }
+  ],
+  "Italy": [
+    {
+      "name": "Pizza",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Gelato",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Opera",
+      "category": "Art",
+      "aliases": []
+    },
+    {
+      "name": "Piano",
+      "category": "Instrument",
+      "aliases": [
+        "pianoforte"
+      ]
+    },
+    {
+      "name": "Leonardo da Vinci",
+      "category": "Person",
+      "aliases": [
+        "da vinci",
+        "leonardo"
+      ]
+    },
+    {
+      "name": "Espresso machine",
+      "category": "Invention",
+      "aliases": [
+        "espresso"
+      ]
+    },
+    {
+      "name": "Tiramisu",
+      "category": "Food",
+      "aliases": []
+    },
+    {
+      "name": "Galileo",
+      "category": "Person",
+      "aliases": [
+        "galileo galilei"
+      ]
+    }
+  ]
+}

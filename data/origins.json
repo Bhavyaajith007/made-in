@@ -1,0 +1,158 @@
+[
+  {
+    "item": "Chess",
+    "country": "India",
+    "fact": "It began as chaturanga around the 6th century.",
+    "category": "Game"
+  },
+  {
+    "item": "Paper",
+    "country": "China",
+    "fact": "Traditionally credited to Cai Lun of the Han dynasty, around 105 CE.",
+    "category": "Invention"
+  },
+  {
+    "item": "Coffee",
+    "country": "Ethiopia",
+    "fact": "Coffee plants first grew wild in the Ethiopian highlands.",
+    "category": "Drink"
+  },
+  {
+    "item": "Potato",
+    "country": "Peru",
+    "fact": "Farmers in the Andes domesticated it thousands of years ago.",
+    "category": "Food"
+  },
+  {
+    "item": "Chihuahua",
+    "country": "Mexico",
+    "fact": "It’s named after the Mexican state of Chihuahua.",
+    "category": "Dog"
+  },
+  {
+    "item": "Shiba Inu",
+    "country": "Japan",
+    "fact": "One of Japan’s oldest native dog breeds.",
+    "category": "Dog"
+  },
+  {
+    "item": "Dachshund",
+    "country": "Germany",
+    "fact": "Bred to hunt badgers. The name means “badger dog.”",
+    "category": "Dog"
+  },
+  {
+    "item": "Labrador Retriever",
+    "country": "Canada",
+    "fact": "Developed from fishing dogs in Newfoundland.",
+    "category": "Dog"
+  },
+  {
+    "item": "Saint Bernard",
+    "country": "Switzerland",
+    "fact": "Bred at an Alpine hospice for mountain rescue.",
+    "category": "Dog"
+  },
+  {
+    "item": "Tango",
+    "country": "Argentina",
+    "fact": "Grew out of the port districts around Buenos Aires in the late 1800s.",
+    "category": "Dance"
+  },
+  {
+    "item": "Samba",
+    "country": "Brazil",
+    "fact": "Rooted in Afro-Brazilian communities in Rio de Janeiro.",
+    "category": "Dance"
+  },
+  {
+    "item": "Flamenco",
+    "country": "Spain",
+    "fact": "Grew out of Andalusia in southern Spain.",
+    "category": "Dance"
+  },
+  {
+    "item": "Reggae",
+    "country": "Jamaica",
+    "fact": "Emerged in Kingston in the late 1960s.",
+    "category": "Music"
+  },
+  {
+    "item": "Jazz",
+    "country": "United States",
+    "fact": "Took shape in New Orleans in the early 1900s.",
+    "category": "Music"
+  },
+  {
+    "item": "Golf",
+    "country": "United Kingdom",
+    "fact": "The modern game took shape in Scotland.",
+    "category": "Sport"
+  },
+  {
+    "item": "Judo",
+    "country": "Japan",
+    "fact": "Founded by Kanō Jigorō in 1882.",
+    "category": "Martial art"
+  },
+  {
+    "item": "Taekwondo",
+    "country": "South Korea",
+    "fact": "Formalised in Korea in the mid-1950s.",
+    "category": "Martial art"
+  },
+  {
+    "item": "Kabaddi",
+    "country": "India",
+    "fact": "A team tag-and-wrestling sport from ancient India.",
+    "category": "Sport"
+  },
+  {
+    "item": "Rubik’s Cube",
+    "country": "Hungary",
+    "fact": "Invented by Ernő Rubik in 1974.",
+    "category": "Puzzle"
+  },
+  {
+    "item": "LEGO",
+    "country": "Denmark",
+    "fact": "Began in Billund as a wooden toy workshop in 1932.",
+    "category": "Toy"
+  },
+  {
+    "item": "Tetris",
+    "country": "Russia",
+    "fact": "Created by Alexey Pajitnov in Moscow in 1984, then the Soviet Union.",
+    "category": "Game"
+  },
+  {
+    "item": "Snakes and Ladders",
+    "country": "India",
+    "fact": "It began as Moksha Patam, a game about virtue and vice.",
+    "category": "Game"
+  },
+  {
+    "item": "Mahjong",
+    "country": "China",
+    "fact": "Developed in Qing-dynasty China.",
+    "category": "Game"
+  },
+  {
+    "item": "Tacos",
+    "country": "Mexico",
+    "fact": "Corn tortillas with fillings go back centuries in Mexico.",
+    "category": "Food"
+  },
+  {
+    "item": "Penicillin",
+    "country": "United Kingdom",
+    "fact": "Alexander Fleming noticed it in London in 1928.",
+    "category": "Discovery"
+  },
+  {
+    "item": "World Wide Web",
+    "country": "Switzerland",
+    "fact": "Proposed at CERN, near Geneva, in 1989.",
+    "category": "Invention"
+  }
+]
