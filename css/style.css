@@ -34,11 +34,17 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .go{font:inherit;font-weight:700;background:var(--gold);color:#0f2233;border:2px solid #0f2233;border-radius:10px;padding:12px 20px;cursor:pointer;margin-top:16px}
 .ghost{font:inherit;font-weight:600;background:transparent;color:var(--ink);border:2px solid var(--ink);border-radius:10px;padding:12px 18px;cursor:pointer;margin-top:16px;margin-left:8px}
 form.guess{display:flex;gap:8px;margin-top:6px}
+form.ai-form{margin:0 0 12px}
+.ai-row{display:flex;gap:8px;margin-top:6px}
+.ai-row .ghost{margin:0;white-space:nowrap}
 input[type=text]{flex:1;min-width:0;font:inherit;font-size:1.05rem;padding:12px 14px;border-radius:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink)}
 .msg{min-height:1.5em;margin:8px 0;color:var(--mute)}
+.sources{display:block;margin-top:5px;font-size:.9rem}
+.sources a{color:var(--teal);margin-right:10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .chip{border-radius:8px;padding:6px 10px;font-weight:600;border:2px solid var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--panel))}
 .chip small{font-weight:400;color:var(--mute);margin-left:6px}
 .chip.miss{border-color:var(--line);border-style:dashed;background:transparent;color:var(--mute)}
 .hidden{display:none}
 .end{font-size:1.2rem;font-weight:600}
+@media(max-width:480px){.ai-row{flex-direction:column}.ai-row .ghost{align-self:flex-start}}

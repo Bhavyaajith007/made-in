@@ -18,6 +18,14 @@
 
 <section id="m1" class="card">
 <div class="stats"><span>Score <b id="sc">0</b></span><span>Streak <b id="st">0</b></span><span>Best streak <b id="bs">0</b></span></div>
+<form class="ai-form" id="aqf">
+<label class="kind" for="aiCountry">Ask AI for a sourced question</label>
+<div class="ai-row">
+<input type="text" id="aiCountry" maxlength="80" placeholder="Country (optional, e.g. Ghana)" autocomplete="off">
+<button class="ghost" type="submit">New AI question</button>
+</div>
+</form>
+<p class="msg" id="aiStatus" aria-live="polite">AI questions use retrieved Wikipedia sources.</p>
 <div id="q"></div>
 </section>
 
@@ -26,16 +34,17 @@
 <span class="kind">Country</span>
 <div class="big" id="cn"></div>
 <form class="guess" id="gf" autocomplete="off">
-<input type="text" id="gi" placeholder="A dog breed, a dish, a game, a person…" aria-label="Your guess">
+<input type="text" id="gi" maxlength="100" placeholder="A dog breed, a dish, a game, a person…" aria-label="Your guess">
 <button class="go" style="margin:0" type="submit">Guess</button>
 </form>
 <p class="msg" id="gm" aria-live="polite"></p>
 <div class="chips" id="ch"></div>
 <button class="go" id="nx2" type="button">Next country</button>
 <button class="ghost" id="rv" type="button">Show answers</button>
-<p class="msg">Our lists are short, so a true answer can still be missing.</p>
+<p class="msg">Our lists are short. Ask AI to check an unlisted answer against retrieved sources.</p>
 </section>
 </main>
+<script src="js/config.js"></script>
 <script src="js/game.js"></script>
 </body>
 </html>
