@@ -69,8 +69,9 @@ in **Settings → Pages → Custom domain** and follow GitHub's DNS instructions
 ## Optional: enable AI questions and source checks
 
 The AI can generate origin questions for a country you enter and check unlisted
-answers against Wikipedia extracts. It cites the retrieved articles. AI answers
-can still be wrong; disputed or unsupported claims are marked uncertain.
+answers against relevant Wikipedia search snippets. It cites the retrieved
+articles. AI answers can still be wrong; disputed or unsupported claims are
+marked uncertain.
 
 The AI backend uses Cloudflare Workers AI's free daily allocation and a
 per-IP request limit. Wikipedia's public API is used for retrieval. Free service
